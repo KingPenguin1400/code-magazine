@@ -16,3 +16,5 @@ Turn a language name into a designed, printable magazine that takes a complete b
 Bold editorial tech magazine: bright blue cover with a huge masthead, clean white pages with blue headings, dark code blocks, peach tip boxes, dark tear-out pocket cheat sheet. Space Grotesk headlines, Inter text, JetBrains Mono code. All of this is already in `assets/magazine.css` with the fonts bundled, so do not rewrite it.
 
 For a requested style change, write a small `override.css` that redefines only what differs (usually the variables at the top of `magazine.css`) and pass it with `--style`. Keep everything the person did not mention. Check that text stays readable on any new background.
+
+![preview.jpg](image of python code magazine)
