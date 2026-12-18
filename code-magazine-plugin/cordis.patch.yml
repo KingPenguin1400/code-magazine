@@ -1,0 +1,6 @@
+plugins:
+  ~@deepseek-harness/skill
+    dirs:
+      - ./skills
+
+(End of file - total 4 lines)
