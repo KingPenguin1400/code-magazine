@@ -17,4 +17,4 @@ Bold editorial tech magazine: bright blue cover with a huge masthead, clean whit
 
 For a requested style change, write a small `override.css` that redefines only what differs (usually the variables at the top of `magazine.css`) and pass it with `--style`. Keep everything the person did not mention. Check that text stays readable on any new background.
 
-![preview.jpg](image of python code magazine)
+![image of python code magazine](preview.jpg)
