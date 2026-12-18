@@ -1,0 +1,10 @@
+{
+    "name": "code-magazine",
+    "version": "2.0.0",
+    "description": "Turn a language name into a designed, printable magazine that takes a complete beginner from nothing installed to a working project.",
+    "dsh": {
+        "bundle": {
+            "patch": "./cordis/patch.yml"
+        }
+    }
+}

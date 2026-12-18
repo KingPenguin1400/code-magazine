@@ -1,0 +1,4 @@
+plugins:
+  ~@deepseek-harness/skill
+    dirs:
+      - ./skills
