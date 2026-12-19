@@ -56,7 +56,7 @@ td{border-bottom:1px solid var(--rule);padding:5px 8px 5px 0;vertical-align:top}
 .cover{background:var(--blue);color:#fff;padding:.5in .55in}
 .cover .issue{display:flex;justify-content:space-between;font:700 8.5pt var(--head);letter-spacing:.22em;
   text-transform:uppercase;border-bottom:2px solid #fff;padding-bottom:10px}
-.cover .masthead{font:700 118pt/.86 var(--head);letter-spacing:-.055em;text-transform:uppercase;margin:.3in 0 .2in;overflow-wrap:anywhere}
+.cover .masthead{font:700 80pt/.9 var(--head);letter-spacing:-.055em;text-transform:uppercase;margin:.3in 0 .2in;overflow-wrap:anywhere}
 .cover .tagline{font:500 20pt/1.2 var(--head);max-width:5.6in}
 .cover .sticker{position:absolute;right:.55in;bottom:2.55in;width:1.5in;height:1.5in;border-radius:50%;background:var(--accent);
   color:var(--ink);display:flex;align-items:center;justify-content:center;text-align:center;
@@ -91,3 +91,11 @@ td{border-bottom:1px solid var(--rule);padding:5px 8px 5px 0;vertical-align:top}
 .end p{color:var(--muted);max-width:4.6in}
 .end .bar{width:1.2in;height:7px;background:var(--blue);margin:18px auto}
 code,pre,pre code,.tip code{font-variant-ligatures:none;font-feature-settings:"calt" 0,"liga" 0}
+
+/* CSS mockups: a drawn picture of what a code snippet produces, placed in spare page space. No iframes. */
+.mock{border:1px solid var(--rule);border-radius:9px;overflow:hidden;margin:6px 0 10px;background:#fff;box-shadow:0 6px 0 rgba(20,87,255,.10);break-inside:avoid}
+.mock>.bar{display:flex;align-items:center;gap:5px;background:#eef1fa;padding:6px 9px;font:600 7pt var(--head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mock>.bar i{width:7px;height:7px;border-radius:50%;background:var(--peach-edge);display:inline-block}
+.mock>.bar i:nth-child(2){background:#ffd166}.mock>.bar i:nth-child(3){background:#58c27d}
+.mock>.view{padding:12px 14px;font:9pt/1.4 var(--text);color:var(--ink)}
+.mock-cap{font:600 7pt var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:-4px 0 8px}
